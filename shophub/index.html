@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ShopHub - Special Promo For All Goods</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="logo">
+          <span class="logo-text">COMPANY</span>
+          <span class="logo-sub">LOGO</span>
+        </div>
+
+        <div class="search-bar">
+          <i class="fas fa-search"></i>
+          <input type="text" placeholder="Search products..." />
+        </div>
+
+        <ul class="nav-menu">
+          <li><a href="#favorites" class="nav-link">FAVORITES</a></li>
+          <li><a href="#fashion" class="nav-link">FASHION</a></li>
+          <li><a href="#electronics" class="nav-link">ELECTRONICS</a></li>
+          <li><a href="#health" class="nav-link">HEALTH & BEAUTY</a></li>
+          <li><a href="#sports" class="nav-link">SPORTS</a></li>
+          <li><a href="#sale" class="nav-link sale-link">SALE</a></li>
+        </ul>
+
+        <div class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-container">
+        <!-- 3D Elements Container -->
+        <div class="elements-3d">
+          <!-- Floating Spheres -->
+          <div class="sphere sphere-1" data-speed="0.5">
+            <i class="fas fa-dollar-sign"></i>
+          </div>
+          <div class="sphere sphere-2" data-speed="0.8">
+            <i class="fas fa-heart"></i>
+          </div>
+          <div class="sphere sphere-3" data-speed="1.2">
+            <i class="fas fa-wifi"></i>
+          </div>
+          <div class="sphere sphere-4" data-speed="0.6">
+            <i class="fas fa-percentage"></i>
+          </div>
+          <div class="sphere sphere-5" data-speed="1.0">
+            <i class="fas fa-shopping-cart"></i>
+          </div>
+          <div class="sphere sphere-6" data-speed="0.7">
+            <i class="fas fa-tag"></i>
+          </div>
+
+          <!-- Phone Mockup -->
+          <div class="phone-mockup" data-speed="0.3">
+            <div class="phone-screen">
+              <div class="phone-content">
+                <div class="app-header">
+                  <i class="fas fa-bars"></i>
+                  <span>ShopHub</span>
+                </div>
+                <div class="app-products">
+                  <div class="product-card-mini"></div>
+                  <div class="product-card-mini"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Platform Circles -->
+          <div class="platform platform-1"></div>
+          <div class="platform platform-2"></div>
+          <div class="platform platform-3"></div>
+          <div class="platform platform-4"></div>
+        </div>
+
+        <!-- Content Section -->
+        <div class="hero-content">
+          <h1 class="hero-title animate-text">
+            SPECIAL PROMO<br />
+            FOR ALL GOODS
+          </h1>
+
+          <p class="hero-description">
+            Discover amazing deals on thousands of products. Shop the latest
+            trends in fashion, electronics, health & beauty, and more. Limited
+            time offers await you!
+          </p>
+
+          <div class="hero-buttons">
+            <button
+              class="btn btn-outline"
+              onclick="scrollToSection('products')">
+              READ MORE
+            </button>
+            <span class="or-text">OR</span>
+            <button class="btn btn-primary" onclick="shopNow()">BUY NOW</button>
+          </div>
+
+          <!-- Dots Indicator -->
+          <div class="dots-indicator">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+          </div>
+
+          <!-- Social Media -->
+          <div class="social-media">
+            <a href="#" class="social-link" aria-label="Twitter">
+              <i class="fab fa-twitter"></i>
+            </a>
+            <a href="#" class="social-link" aria-label="LinkedIn">
+              <i class="fab fa-linkedin-in"></i>
+            </a>
+            <a href="#" class="social-link" aria-label="Facebook">
+              <i class="fab fa-facebook-f"></i>
+            </a>
+            <a href="#" class="social-link" aria-label="Instagram">
+              <i class="fab fa-instagram"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll Indicator -->
+      <div class="scroll-indicator">
+        <div class="mouse">
+          <div class="wheel"></div>
+        </div>
+        <p>Scroll Down</p>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+      <div class="features-container">
+        <div class="feature-card" data-aos="fade-up">
+          <div class="feature-icon">
+            <i class="fas fa-truck"></i>
+          </div>
+          <h3>Free Shipping</h3>
+          <p>On orders over $50</p>
+        </div>
+        <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="feature-icon">
+            <i class="fas fa-shield-alt"></i>
+          </div>
+          <h3>Secure Payment</h3>
+          <p>100% secure checkout</p>
+        </div>
+        <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="feature-icon">
+            <i class="fas fa-undo"></i>
+          </div>
+          <h3>Easy Returns</h3>
+          <p>30-day return policy</p>
+        </div>
+        <div class="feature-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="feature-icon">
+            <i class="fas fa-headset"></i>
+          </div>
+          <h3>24/7 Support</h3>
+          <p>Dedicated support</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Products Preview Section -->
+    <section class="products" id="products">
+      <div class="section-header">
+        <h2>TRENDING NOW</h2>
+        <p>Check out our hottest deals</p>
+      </div>
+      <div class="products-grid">
+        <div class="product-card">
+          <div class="product-badge">SALE</div>
+          <div class="product-image">
+            <i class="fas fa-headphones"></i>
+          </div>
+          <h3>Wireless Headphones</h3>
+          <p class="product-price">
+            <span class="old-price">$199</span>
+            <span class="new-price">$149</span>
+          </p>
+          <button class="add-to-cart">Add to Cart</button>
+        </div>
+        <div class="product-card">
+          <div class="product-image">
+            <i class="fas fa-clock"></i>
+          </div>
+          <h3>Smart Watch</h3>
+          <p class="product-price">$299</p>
+          <button class="add-to-cart">Add to Cart</button>
+        </div>
+        <div class="product-card">
+          <div class="product-badge new">NEW</div>
+          <div class="product-image">
+            <i class="fas fa-camera"></i>
+          </div>
+          <h3>Digital Camera</h3>
+          <p class="product-price">$599</p>
+          <button class="add-to-cart">Add to Cart</button>
+        </div>
+        <div class="product-card">
+          <div class="product-image">
+            <i class="fas fa-shoe-prints"></i>
+          </div>
+          <h3>Sports Shoes</h3>
+          <p class="product-price">$89</p>
+          <button class="add-to-cart">Add to Cart</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-section">
+          <h4>About Us</h4>
+          <p>
+            Your one-stop shop for everything you need. Quality products,
+            amazing prices.
+          </p>
+        </div>
+        <div class="footer-section">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><a href="#">FAQs</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>Categories</h4>
+          <ul>
+            <li><a href="#">Fashion</a></li>
+            <li><a href="#">Electronics</a></li>
+            <li><a href="#">Sports</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>Newsletter</h4>
+          <div class="newsletter-form">
+            <input type="email" placeholder="Your email" />
+            <button>Subscribe</button>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 ShopHub. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
